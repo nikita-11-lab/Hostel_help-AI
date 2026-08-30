@@ -117,15 +117,13 @@ st.markdown(
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 
-PROJECT_DIR = os.path.dirname(APP_DIR)
-
 DATA_PATH = os.path.join(
     APP_DIR,
     "d1_nlp.csv"
 )
 
 MODEL_DIR = os.path.join(
-    PROJECT_DIR,
+    APP_DIR,
     "models"
 )
 
@@ -133,8 +131,6 @@ DB_PATH = os.path.join(
     APP_DIR,
     "hostelhelp.db"
 )
-
-
 # ============================================================
 # MODEL FILES
 # ============================================================
